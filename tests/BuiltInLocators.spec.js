@@ -9,9 +9,8 @@ await expect(logo).toBeVisible();
 
 await page.getByPlaceholder('Username').fill('Admin')
 await page.getByPlaceholder('Password').fill('admin123')
-
+// @ts-ignore
 await page.getByRole('button',{type : 'submit'}).click();
-
-const userName  = await page.getByText('Dholu Doe')
+const userName  = page.getByText('Dholu Doe');
 await expect(userName).toBeVisible()
 })

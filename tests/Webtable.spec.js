@@ -24,7 +24,7 @@ test("Handle web table",async ({page})=>{
         // })
 
     //here we check the box 
-    // dont get confused we are filtering using matched row so locator is like (#productTable tbody tr td input)
+    // don't get confused we are filtering using matched row so locator is like (#productTable tbody tr td input)
 
         // await matchedrow.locator('input').check();//#productTable tbody tr input
 

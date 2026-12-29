@@ -26,6 +26,11 @@ test('Single selected drop down', async ({page}) => {
         // const content=await page.locator('#country').textContent();
         // console.log(content);
         // await expect(content.includes('France')).toBeTruthy();
+        
+        //Better approach 1: Get all options as an array, then check exactly
+        // const options = await page.locator('#country option').allTextContents();
+        // console.log(options);
+        // expect(options).toContain('France');
 
     //4) check presence of value in the drop down --approch 2
         // const options=await page.$$('#country option');

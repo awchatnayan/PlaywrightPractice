@@ -23,7 +23,8 @@ const options=await page.$$("//div[@id='react-select-2-listbox']//div[@class='cs
    const value=await option.textContent();
    // @ts-ignore
    if(value.includes('Another root option')){
-        await option.click()
+        await option.click();
+        break;
    }
  }
 

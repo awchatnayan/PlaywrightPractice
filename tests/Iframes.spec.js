@@ -43,7 +43,7 @@ test('how to Handle nestediframe',async({page})=>{
     const childframes=await frame3.childFrames();
     childframes[0].locator("//div[@id='i9']").check();
 
-await page.waitForTimeout(5000);
+    await page.waitForTimeout(5000);
 
 
 })

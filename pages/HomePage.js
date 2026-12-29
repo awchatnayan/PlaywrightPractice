@@ -33,9 +33,4 @@ exports.HomePage =
         async gotoCart() {
             await this.page.locator(this.cart).click();
         }
-
-
-
-
-
     }

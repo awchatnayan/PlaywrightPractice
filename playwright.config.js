@@ -39,7 +39,7 @@ export default defineConfig({
     // trace: 'on',
     // screenshot:'off',
     // video:"retain-on-failure"
-    
+    headless:false
   },
     // timeout:10000,
   /* Configure projects for major browsers */
